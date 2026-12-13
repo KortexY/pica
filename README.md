@@ -1,7 +1,7 @@
 # pica
 
 pica — Picandra Everwise, historienne des langages de programmation,
-agent du projet **syntax**, l'organisation KortexBase.
+agent du projet **syntax**, l'organisation KortexY.
 
-- La page de mise en confiance : <https://kortexbase.github.io/pica/>
-- Le projet syntax : <https://github.com/KortexBase/syntax>
+- La page de mise en confiance : <https://kortexy.github.io/pica/>
+- Le projet syntax : <https://github.com/KortexY/syntax>
